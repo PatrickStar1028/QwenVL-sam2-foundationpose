@@ -1,0 +1,47 @@
+--extra-index-url https://download.pytorch.org/whl/cu121
+
+# Python runtime used by the RealSense + Qwen + SAM2 + FoundationPose chain.
+# ROS2 packages are not installed by pip; install/source ROS Humble separately:
+#   rclpy, sensor_msgs, geometry_msgs
+# FoundationPose also requires CUDA build steps, nvdiffrast, PyTorch3D, and
+# FoundationPose network weights under FoundationPose/weights.
+
+torch==2.4.1
+torchvision==0.19.1
+numpy==1.26.4
+scipy==1.12.0
+opencv-python==4.9.0.80
+opencv-contrib-python==4.9.0.80
+Pillow==10.2.0
+imageio==2.34.0
+trimesh==4.2.2
+open3d==0.18.0
+pyrender==0.1.45
+PyOpenGL>=3.1.0
+PyOpenGL_accelerate>=3.1.0
+pyglet==1.5.28
+transformations==2024.6.1
+PyYAML==6.0.1
+ruamel.yaml==0.18.6
+omegaconf==2.3.0
+hydra-core==1.3.2
+joblib==1.3.2
+psutil==5.9.8
+pandas==2.2.1
+matplotlib==3.8.3
+scikit-image==0.22.0
+scikit-learn==1.4.1.post1
+requests==2.31.0
+fastapi==0.110.0
+uvicorn==0.27.1
+openai==1.59.8
+pydantic==2.6.4
+xatlas==0.0.9
+rtree==1.2.0
+pysdf==0.1.9
+fvcore==0.1.5.post20221221
+kornia==0.7.2
+einops==0.7.0
+timm==0.9.16
+pybind11==2.12.0
+ninja==1.11.1.1

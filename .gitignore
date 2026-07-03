@@ -1,0 +1,32 @@
+__pycache__/
+*.py[cod]
+*.so
+*.o
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.vscode/
+
+# Generated outputs
+output/
+*_visualization/
+*.mp4
+*.avi
+*.npy
+
+# Large model weights and local builds
+FoundationPose/weights/
+FoundationPose/weights
+FoundationPose/mycpp/build/
+FoundationPose/mycpp/build
+FoundationPose/bundlesdf/mycuda/
+FoundationPose/bundlesdf/mycuda
+sam2/checkpoints/*.pt
+Cutie/weights/
+Qwen2-VL/weights/
+sam-hq/pretrained_checkpoints/
+
+# Local credentials/configuration
+.env
+*.key
